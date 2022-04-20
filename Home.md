@@ -7,5 +7,5 @@
 
 # Menu
 
-- [How to create avif images using cavif](How_to_create_AVIF_images)
-- [How to run regression test](How_to_run_regression_tests)
+- [How to create avif images using cavif](How-to-create-AVIF-images)
+- [How to run regression test](How-to-run-regression-tests)
