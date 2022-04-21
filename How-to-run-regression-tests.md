@@ -16,7 +16,7 @@ You can also use [brew](https://brew.sh/) to install imagemagick:
 brew install imagemagick
 ```
 
-# Run regression test
+# Run regression tests
 
 ```bash
 make compare -j
